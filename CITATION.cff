@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Research Papers: Vehicle Collision Prediction and Explainable AI for Credit Decisions"
+authors:
+  - family-names: Agarwal
+    given-names: Yashika
+    affiliation: "Banasthali Vidyapith"
+date-released: "2026-11-30"
+repository-code: "https://github.com/yashii2202/research-papers"
+keywords:
+  - explainable AI
+  - collision prediction
+  - credit scoring
+  - deep learning
